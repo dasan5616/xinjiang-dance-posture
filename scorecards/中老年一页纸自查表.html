@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新疆舞形体自查表 · 一页纸</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --sub:#555; --line:#333; --soft:#ddd;
+    --accent:#8a1f1f; --pass:#f5f0e6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC",SimHei,sans-serif;
+    color:var(--ink); background:#eee; padding:20px 12px; line-height:1.45;
+  }
+  .sheet{max-width:210mm;margin:0 auto;background:#fff;padding:20px 22px;}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:20px;}
+  h1{font-size:26px;letter-spacing:2px;font-weight:700;}
+  .lead{font-size:14px;color:var(--sub);margin-top:3px;}
+  .meta{font-size:15px;text-align:right;line-height:1.9;}
+  .meta span{border-bottom:1px solid var(--line);display:inline-block;width:96px;}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:14px;border-top:2px solid var(--line);padding-top:12px;}
+  .sec{border:1px solid var(--line);border-radius:6px;padding:9px 12px;margin-bottom:10px;}
+  .sec h3{font-size:17px;margin-bottom:6px;border-bottom:1px solid var(--soft);padding-bottom:4px;display:flex;justify-content:space-between;align-items:center;}
+  .sec h3 .no{color:var(--accent);font-size:14px;font-weight:normal;}
+  .item{display:flex;align-items:flex-start;gap:8px;font-size:15px;margin:5px 0;}
+  .box{width:16px;height:16px;border:2px solid var(--line);border-radius:3px;flex:none;margin-top:2px;}
+  .tip{background:var(--pass);border-left:5px solid var(--accent);padding:10px 14px;font-size:16px;font-weight:bold;line-height:1.6;}
+  .score-row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:12px;border-top:2px solid var(--line);padding-top:10px;font-size:15px;}
+  .score-box{border:2px solid var(--line);padding:4px 16px;font-size:19px;font-weight:bold;white-space:nowrap;}
+  .print-btn{display:block;margin:0 auto 16px;padding:10px 28px;font-size:16px;cursor:pointer;border:2px solid var(--accent);background:#fff;color:var(--accent);border-radius:6px;font-family:inherit;}
+  @media print{
+    body{background:#fff;padding:0;}
+    .print-btn{display:none;}
+    @page{size:A4 portrait;margin:12mm;}
+    .cols{gap:0 16px;}
+  }
+  @media(max-width:640px){
+    .cols{grid-template-columns:1fr;}
+    .meta{text-align:left;}
+  }
+</style>
+</head>
+<body>
+<button class="print-btn" onclick="window.print()">打印这张表（A4 一页）</button>
+
+<div class="sheet">
+  <div class="top">
+    <div>
+      <h1>新疆舞形体自查表</h1>
+      <div class="lead">练完花 3 分钟，自己给自己打个分</div>
+    </div>
+    <div class="meta">
+      姓名：<span></span><br>
+      日期：<span></span>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <div class="sec">
+        <h3><span>1 · 基本体态</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>头抬起来，眼睛看远</div>
+        <div class="item"><span class="box"></span>腰立直、背挺起，不塌腰</div>
+        <div class="item"><span class="box"></span>肩膀放松，没有耸肩</div>
+      </div>
+      <div class="sec">
+        <h3><span>2 · 手型手位</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>手腕转得灵活、圆润</div>
+        <div class="item"><span class="box"></span>转腕时肩膀不动</div>
+        <div class="item"><span class="box"></span>手位到位（托手、托帽等）</div>
+      </div>
+      <div class="sec">
+        <h3><span>3 · 脚位步伐</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>三步一抬，抬步不往上跳</div>
+        <div class="item"><span class="box"></span>膝盖有微微的颤动</div>
+        <div class="item"><span class="box"></span>脚步稳，身体不左右晃</div>
+      </div>
+      <div class="sec">
+        <h3><span>4 · 移颈与头</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>用眼神带动脖子左右移动</div>
+        <div class="item"><span class="box"></span>肩膀不跟着一起耸</div>
+        <div class="item"><span class="box"></span>幅度小、动作轻巧</div>
+      </div>
+    </div>
+    <div>
+      <div class="sec">
+        <h3><span>5 · 节奏韵律</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>踩得上鼓点、切分音</div>
+        <div class="item"><span class="box"></span>弱拍处做了"挑"和"绕"</div>
+        <div class="item"><span class="box"></span>呼吸短而有力，不憋气</div>
+      </div>
+      <div class="sec">
+        <h3><span>6 · 眼神与表情</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>眼睛跟着手走</div>
+        <div class="item"><span class="box"></span>面带笑意，精神饱满</div>
+        <div class="item"><span class="box"></span>动作有收有放</div>
+      </div>
+      <div class="sec">
+        <h3><span>7 · 整体感觉</span><span class="no">达几项？</span></h3>
+        <div class="item"><span class="box"></span>挺拔但不僵硬</div>
+        <div class="item"><span class="box"></span>微颤但不往上窜</div>
+        <div class="item"><span class="box"></span>从头到脚都协调</div>
+      </div>
+      <div class="tip">口诀：挺拔而不僵，微颤而不窜；上身撒得开，脚步不离散。</div>
+    </div>
+  </div>
+
+  <div class="score-row">
+    <div>今天做到了 <strong>____ / 21</strong> 项</div>
+    <div>18–21 优秀 ｜ 14–17 良好 ｜ 14 以下 多练前三项</div>
+    <div class="score-box">得分：____</div>
+  </div>
+</div>
+</body>
+</html>
