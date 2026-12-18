@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新疆舞跳前安全自查卡</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+    background: #e9e5df;
+    color: #1a1a1a;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .toolbar { display: flex; gap: 12px; }
+  button {
+    font-size: 17px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .card {
+    width: 210mm;
+    min-height: 297mm;
+    background: #fffdf9;
+    padding: 14mm 15mm;
+    box-shadow: 0 4px 20px rgba(0,0,0,.15);
+  }
+  h1 { font-size: 34px; text-align: center; letter-spacing: 2px; }
+  .sub { font-size: 18px; text-align: center; color: #666; margin-top: 6px; }
+  .slogan {
+    font-size: 22px; text-align: center; font-weight: 700;
+    color: #b23b3b; margin: 12px 0 18px;
+  }
+  .lights { display: flex; flex-direction: column; gap: 12px; }
+  .light {
+    border: 3px solid; border-radius: 12px; padding: 12px 16px;
+  }
+  .light.red { border-color: #d64545; background: #fff2f2; }
+  .light.yellow { border-color: #d99b1c; background: #fff8e8; }
+  .light.green { border-color: #2f9e5f; background: #eefaf1; }
+  .light h2 { font-size: 26px; display: flex; align-items: center; gap: 12px; }
+  .dot { width: 22px; height: 22px; border-radius: 50%; display: inline-block; }
+  .red .dot { background: #d64545; }
+  .yellow .dot { background: #d99b1c; }
+  .green .dot { background: #2f9e5f; }
+  .light p { font-size: 19px; line-height: 1.5; margin-top: 6px; }
+  .rule {
+    margin-top: 18px; border: 3px solid #c0392b; border-radius: 12px;
+    padding: 12px 16px; background: #fff4f3;
+  }
+  .rule h2 { font-size: 24px; color: #c0392b; }
+  .rule p { font-size: 19px; line-height: 1.5; margin-top: 6px; }
+  .steps {
+    margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;
+  }
+  .step { border: 2px solid #ddd; border-radius: 10px; padding: 10px; }
+  .step h3 { font-size: 20px; color: #444; margin-bottom: 6px; }
+  .step p { font-size: 16px; line-height: 1.5; }
+  .foot {
+    margin-top: 18px; border-top: 2px dashed #ccc; padding-top: 12px;
+    font-size: 15px; color: #777; line-height: 1.5; text-align: center;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    .card { box-shadow: none; width: 100%; min-height: auto; }
+    @page { size: A4 portrait; margin: 10mm; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button onclick="window.print()">打印这张卡</button>
+  </div>
+
+  <div class="card">
+    <h1>新疆舞 · 跳前安全自查卡</h1>
+    <div class="sub">公园景区舞场散跳 · 打印出来带去舞场</div>
+    <div class="slogan">先不受伤，再求美</div>
+
+    <div class="lights">
+      <div class="light red">
+        <h2><span class="dot"></span>红灯 · 今天不跳</h2>
+        <p>关节肿痛、腿麻、胸闷头晕、近期扭伤未愈、饭后不到 40 分钟、酒后。出现任一条，今天别上场，必要时就医。</p>
+      </div>
+      <div class="light yellow">
+        <h2><span class="dot"></span>黄灯 · 少跳跳慢</h2>
+        <p>腰突史、膝踝旧伤、体重偏高、长期久坐、年龄超过 68 岁、当天疲劳。只做绿灯动作，控制在 30 分钟内，避开转腰和跳跃。</p>
+      </div>
+      <div class="light green">
+        <h2><span class="dot"></span>绿灯 · 正常跳</h2>
+        <p>上面都没有，也热身过了。正常跳，单次 30–60 分钟、微微出汗为宜。</p>
+      </div>
+    </div>
+
+    <div class="rule">
+      <h2>腿麻是警报，不是酸痛</h2>
+      <p>腿麻、腿痛、像有根筋被拉扯，提示神经可能受压。出现就停，别硬撑，及时就医。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <h3>跳前</h3>
+        <p>定灯 → 热身 5–10 分钟 → 选平地、穿软底防滑鞋 → 空腹或饭后 40 分钟内不跳。</p>
+      </div>
+      <div class="step">
+        <h3>跳中</h3>
+        <p>腿麻、刺痛、胸闷、头晕立即停；累了就歇，别加大幅度。</p>
+      </div>
+      <div class="step">
+        <h3>跳后</h3>
+        <p>拉伸小腿、膝、腰、颈；扭伤按 RICE：休息·冰敷·加压·抬高，不缓解就医。</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      仅为公开资料整理，不构成医疗建议；已有伤病请遵医嘱，身体不适请就医。<br>
+      新疆舞小镜子 · 安全红绿灯系列
+    </div>
+  </div>
+</body>
+</html>
